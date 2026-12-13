@@ -1,0 +1,2 @@
+Git is a distributed version contr0l system that tracks changes to file.
+Git lets many developers work on the same project safely.
